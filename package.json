@@ -1,0 +1,16 @@
+{
+  "name": "barber-booking-bot",
+  "version": "1.0.0",
+  "description": "Telegram-бот для онлайн-записи в барбершоп на grammy, sql.js и Express",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "check": "node --check src/index.js src/config.js src/db.js src/bot.js src/admin.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "grammy": "^1.35.0",
+    "sql.js": "^1.12.0"
+  }
+}
